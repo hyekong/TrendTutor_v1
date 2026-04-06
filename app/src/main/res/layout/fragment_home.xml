@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    홈 화면 레이아웃.
+    NestedScrollView로 전체를 스크롤 가능하게 하고,
+    내부에 인사 헤더 → 트렌드 가로 스크롤 → 최신 후기 2개를 배치한다.
+-->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingTop="24dp"
+        android:paddingBottom="24dp">
+
+        <!-- ── 헤더 인사 영역 ── -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="안녕하세요! 👋"
+                android:textColor="@color/text_primary"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="오늘의 유행, 함께 배워볼까요?"
+                android:textColor="@color/text_sub"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- ── 트렌드 섹션 헤더 ── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginStart="20dp"
+            android:text="지금 뜨는 트렌드 🔥"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <!-- HOT 트렌드 가로 스크롤 -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_hot_trends"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:clipToPadding="false"
+            android:paddingHorizontal="20dp"
+            android:orientation="horizontal" />
+
+        <!-- ── 최신 후기 섹션 헤더 ── -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:layout_marginStart="20dp"
+            android:text="최신 후기 💬"
+            android:textColor="@color/text_primary"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <!-- 최신 후기 카드 2개 -->
+        <LinearLayout
+            android:id="@+id/layout_recent_posts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="12dp"
+            android:paddingHorizontal="20dp">
+
+            <!-- 게시물 미리보기 카드 1 -->
+            <include
+                android:id="@+id/post_preview_1"
+                layout="@layout/item_post_preview" />
+
+            <!-- 게시물 미리보기 카드 2 -->
+            <include
+                android:id="@+id/post_preview_2"
+                layout="@layout/item_post_preview" />
+
+            <!-- 게시물이 없을 때 표시 -->
+            <TextView
+                android:id="@+id/tv_empty_posts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="24dp"
+                android:text="아직 후기가 없어요.\n커뮤니티 탭에서 첫 번째 후기를 남겨보세요! 💜"
+                android:textColor="@color/text_sub"
+                android:textSize="14sp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

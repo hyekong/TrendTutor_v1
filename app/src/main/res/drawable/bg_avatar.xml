@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 사용자 아바타 원형 배경 — 보라 그라데이션 (#7C3AED → #A855F7) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:startColor="@color/purple_primary"
+        android:endColor="@color/avatar_end"
+        android:angle="135" />
+</shape>

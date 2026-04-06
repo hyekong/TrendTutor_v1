@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 트렌드 이미지 플레이스홀더 — 이미지 파일이 없을 때 표시되는 보라 그라데이션 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="@color/purple_primary"
+        android:endColor="@color/avatar_end"
+        android:angle="135" />
+</shape>

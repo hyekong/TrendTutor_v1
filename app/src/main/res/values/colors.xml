@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ── 기본 시스템 색상 ── -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ── 디자인 시스템 (AGENTS.md 기준) ── -->
+    <!-- 메인 컬러: 보라 — 버튼, 탭 선택, 강조 요소 -->
+    <color name="purple_primary">#7C3AED</color>
+    <!-- 포인트 컬러: 노랑 — 좋아요, 뱃지, HOT 태그 -->
+    <color name="yellow_accent">#F59E0B</color>
+    <!-- 앱 배경색 -->
+    <color name="bg_main">#F5F0FF</color>
+    <!-- 본문 텍스트 -->
+    <color name="text_primary">#1E1B4B</color>
+    <!-- 보조 텍스트 (날짜, 설명 등) -->
+    <color name="text_sub">#6B7280</color>
+
+    <!-- ── 카테고리 뱃지 색상 ── -->
+    <!-- 음식 뱃지 -->
+    <color name="badge_food_bg">#FEF3C7</color>
+    <color name="badge_food_text">#92400E</color>
+    <!-- 줄임말·합성어(신조어) 뱃지 -->
+    <color name="badge_word_bg">#D1FAE5</color>
+    <color name="badge_word_text">#065F46</color>
+    <!-- 밈 뱃지 -->
+    <color name="badge_meme_bg">#EDE9FE</color>
+    <color name="badge_meme_text">#7C3AED</color>
+
+    <!-- ── 프로필 화면 전용 색상 ── -->
+    <!-- 헤더 아바타 원 배경: 25% 반투명 흰색 -->
+    <color name="profile_avatar_bg">#40FFFFFF</color>
+    <!-- 헤더 통계 카드 배경: 15% 반투명 흰색 -->
+    <color name="profile_stat_bg">#26FFFFFF</color>
+    <!-- 헤더 서브텍스트 (자녀 나이): 80% 반투명 흰색 -->
+    <color name="profile_header_subtext">#CCFFFFFF</color>
+    <!-- 설정 아이템 카드 테두리 -->
+    <color name="setting_border">#E5E7EB</color>
+
+    <!-- ── 커뮤니티 전용 색상 ── -->
+    <!-- 좋아요 활성화 (빨강 하트) -->
+    <color name="like_active">#EF4444</color>
+    <!-- 아바타 그라데이션 끝 색상 (#7C3AED → #A855F7) -->
+    <color name="avatar_end">#A855F7</color>
+</resources>

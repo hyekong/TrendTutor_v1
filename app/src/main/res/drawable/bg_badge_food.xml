@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 음식 카테고리 뱃지 배경 — 연한 노랑 둥근 사각형 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/badge_food_bg" />
+    <corners android:radius="6dp" />
+</shape>

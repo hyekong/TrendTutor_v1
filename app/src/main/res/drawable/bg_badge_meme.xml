@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 밈 카테고리 뱃지 배경 — 연한 보라 둥근 사각형 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/badge_meme_bg" />
+    <corners android:radius="6dp" />
+</shape>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ChipGroup 필터 칩 배경 색상 State List
+     선택됨: #7C3AED(보라)  /  미선택: 연한 보라 (#EDE9FE) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true"  android:color="@color/purple_primary" />
+    <item android:color="@color/badge_meme_bg" />
+</selector>

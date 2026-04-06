@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    NavGraph — 앱 전체 화면 전환을 정의한다.
+    startDestination: 앱 실행 시 처음 보이는 화면 (홈 탭)
+
+    각 <fragment> id는 bottom_nav_menu.xml의 item id와 일치 → NavigationUI 자동 연동
+-->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- 탭 1: 홈 -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.trendtutor.app.ui.home.HomeFragment"
+        android:label="@string/tab_home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- 탭 2: 트렌드 사전 -->
+    <fragment
+        android:id="@+id/trendFragment"
+        android:name="com.trendtutor.app.ui.trend.TrendFragment"
+        android:label="@string/tab_trend"
+        tools:layout="@layout/fragment_trend" />
+
+    <!-- 탭 3: 커뮤니티 -->
+    <fragment
+        android:id="@+id/communityFragment"
+        android:name="com.trendtutor.app.ui.community.CommunityFragment"
+        android:label="@string/tab_community"
+        tools:layout="@layout/fragment_community" />
+
+    <!-- 탭 4: 프로필 -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.trendtutor.app.ui.profile.ProfileFragment"
+        android:label="@string/tab_profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

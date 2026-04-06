@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ImageView 배경 — 이미지 로드 전 배경색 제공 및 clipToOutline 기준 모양 정의 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/bg_main" />
+    <corners android:radius="12dp" />
+</shape>

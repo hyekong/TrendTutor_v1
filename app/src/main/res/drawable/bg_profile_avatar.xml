@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 프로필 헤더 아바타 원형 배경 — 25% 반투명 흰색 (그라데이언트 헤더 위에 올라감) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/profile_avatar_bg" />
+</shape>

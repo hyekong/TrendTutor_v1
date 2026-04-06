@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 프로필 헤더 배경 — 보라 그라데이언트 (#7C3AED → #A855F7, 135도 대각선) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:startColor="@color/purple_primary"
+        android:endColor="@color/avatar_end"
+        android:angle="135" />
+</shape>

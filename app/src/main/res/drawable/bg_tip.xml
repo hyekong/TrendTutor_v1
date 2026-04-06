@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 꿀팁 섹션 배경 (연한 보라 둥근 사각형 — #EDE9FE) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/badge_meme_bg" />
+    <corners android:radius="12dp" />
+</shape>

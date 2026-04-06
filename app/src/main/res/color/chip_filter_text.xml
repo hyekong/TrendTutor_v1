@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ChipGroup 필터 칩 텍스트 색상 State List
+     선택됨: 흰색  /  미선택: 보라 (#7C3AED) -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true"  android:color="@color/white" />
+    <item android:color="@color/purple_primary" />
+</selector>
